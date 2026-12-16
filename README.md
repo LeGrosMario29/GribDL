@@ -1,6 +1,6 @@
 # AvelBraz — Acquisition GRIB2 Maritime (Projet Open Source)
 
-**AvelBraz** est un logiciel **Open Source** gratuit dédié à la navigation maritime. Il permet de sélectionner visuellement une zone géographique sur une carte marine et de télécharger des fichiers **WMO GRIB Edition 2 (`.grb`)** découpés au plus juste (vent, rafales, pression, température, précipitations, vagues, courants) pour **qtVlm, OpenCPN, Adrena, TimeZero et Squid**.
+**AvelBraz** est un logiciel **Open Source** gratuit dédié à la navigation maritime. Il permet de sélectionner visuellement une zone géographique sur une carte marine et de télécharger des fichiers **WMO GRIB Edition 2 (`.grb`)** découpés au plus juste (vent, rafales, pression, température, précipitations, vagues, courants).
 
 ---
 
