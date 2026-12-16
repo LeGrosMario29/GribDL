@@ -1,0 +1,7 @@
+{
+  "name": "grib2sail Web - Simulateur & Automatisation GRIB Météo",
+  "description": "Application interactive d'automatisation et de téléchargement de fichiers GRIB météo maritimes (AROME, GFS, ECMWF, ARPEGE) avec emprise géographique dynamique, calculs en temps réel et générateur CLI grib2sail.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

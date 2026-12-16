@@ -1,0 +1,13 @@
+node_modules/
+build/
+dist/
+coverage/
+downloads/
+bin/
+public/bin/*.exe
+*.zip
+.DS_Store
+*.log
+.env*
+!.env.example
+
